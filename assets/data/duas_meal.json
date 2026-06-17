@@ -1,0 +1,62 @@
+[
+  {
+    "order": 1,
+    "content": "بِسْمِ اللَّهِ",
+    "translation": "In the name of Allah.",
+    "transliteration": "Bismillah.",
+    "source": "Narrated by 'Umar ibn Abi Salamah (RA). Al-Bukhari and Muslim.",
+    "count": 1,
+    "fadl": "The Prophet (peace be upon him) said: Mention the name of Allah and eat with your right hand.",
+    "type": 0
+  },
+  {
+    "order": 2,
+    "content": "بِسْمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ",
+    "translation": "In the name of Allah at the beginning and at the end.",
+    "transliteration": "Bismillahi fi awwalihi wa akhirih.",
+    "source": "Narrated by Aishah (RA). Abu Dawud, At-Tirmidhi.",
+    "count": 1,
+    "fadl": "If one forgets to say Bismillah at the start, say this when remembering.",
+    "type": 0
+  },
+  {
+    "order": 3,
+    "content": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ",
+    "translation": "All praise is due to Allah who has fed me this and provided it for me without any might or power from myself.",
+    "transliteration": "Alhamdu lillahil-ladhi at'amani hadha wa razaqanihi min ghayri hawlim minni wa la quwwah.",
+    "source": "Narrated by Abu Sa'id al-Khudri (RA). Abu Dawud, At-Tirmidhi, Ibn Majah.",
+    "count": 1,
+    "fadl": "Whoever says this after eating, his past sins are forgiven.",
+    "type": 0
+  },
+  {
+    "order": 4,
+    "content": "الْحَمْدُ لِلَّهِ حَمْداً كَثِيراً طَيِّباً مُبَارَكاً فِيهِ، غَيْرَ مَكْفِيٍّ وَلاَ مُوَدَّعٍ وَلاَ مُسْتَغْنًى عَنْهُ رَبَّنَا",
+    "translation": "All praise is due to Allah, praise that is abundant, pure, and blessed, a praise that is not sufficient, nor abandoned, nor dispensed with, our Lord.",
+    "transliteration": "Alhamdu lillahi hamdan kathiran tayyiban mubarakan fih, ghayra makfiyyin wa la muwadda'in wa la mustaghnan 'anhu Rabbana.",
+    "source": "Narrated by Abu Umamah (RA). Al-Bukhari.",
+    "count": 1,
+    "fadl": "The Prophet (peace be upon him) said that saying this after a meal is equivalent to thanking Allah for the meal.",
+    "type": 0
+  },
+  {
+    "order": 5,
+    "content": "اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْراً مِنْهُ",
+    "translation": "O Allah, bless it for us and feed us with something better than it.",
+    "transliteration": "Allahumma barik lana fihi wa at'imna khayran minhu.",
+    "source": "Narrated by Mu'adh ibn Anas (RA). Abu Dawud, At-Tirmidhi.",
+    "count": 1,
+    "fadl": "Dua when finishing a meal.",
+    "type": 0
+  },
+  {
+    "order": 6,
+    "content": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي وَسَقَانِي وَأَرْزَقَنِي",
+    "translation": "All praise is due to Allah who has fed me, given me drink, and provided for me.",
+    "transliteration": "Alhamdu lillahil-ladhi at'amani wa saqani wa arzaqani.",
+    "source": "Narrated by Anas (RA). Abu Dawud.",
+    "count": 1,
+    "fadl": "Dua after drinking water or finishing a meal.",
+    "type": 0
+  }
+]

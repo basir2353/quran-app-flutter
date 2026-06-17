@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "mappings": [
+    { "verse_key": "1:1", "dua_order": 1 },
+    { "verse_key": "1:2", "dua_order": 1 },
+    { "verse_key": "1:5", "dua_order": 10 },
+    { "verse_key": "1:6", "dua_order": 10 },
+    { "verse_key": "1:7", "dua_order": 10 },
+    { "verse_key": "2:255", "dua_order": 2 },
+    { "verse_key": "2:285", "dua_order": 3 },
+    { "verse_key": "2:286", "dua_order": 3 },
+    { "verse_key": "3:8", "dua_order": 33 },
+    { "verse_key": "3:16", "dua_order": 11 },
+    { "verse_key": "7:23", "dua_order": 11 },
+    { "verse_key": "10:85", "dua_order": 11 },
+    { "verse_key": "14:40", "dua_order": 10 },
+    { "verse_key": "18:10", "dua_order": 35 },
+    { "verse_key": "21:87", "dua_order": 41 },
+    { "verse_key": "21:89", "dua_order": 42 },
+    { "verse_key": "23:118", "dua_order": 11 },
+    { "verse_key": "25:74", "dua_order": 44 },
+    { "verse_key": "27:19", "dua_order": 45 },
+    { "verse_key": "40:44", "dua_order": 11 },
+    { "verse_key": "66:8", "dua_order": 11 },
+    { "verse_key": "112:1", "dua_order": 4 },
+    { "verse_key": "113:1", "dua_order": 5 },
+    { "verse_key": "114:1", "dua_order": 6 }
+  ]
+}

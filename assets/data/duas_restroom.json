@@ -1,0 +1,42 @@
+[
+  {
+    "order": 1,
+    "content": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "translation": "O Allah, I seek refuge in You from the male and female devils.",
+    "transliteration": "Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith.",
+    "source": "Narrated by Anas (RA). Al-Bukhari and Muslim.",
+    "count": 1,
+    "fadl": "Say when entering the restroom.",
+    "type": 0
+  },
+  {
+    "order": 2,
+    "content": "بِسْمِ اللَّهِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+    "translation": "In the name of Allah. O Allah, I seek refuge in You from the male and female devils.",
+    "transliteration": "Bismillah. Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith.",
+    "source": "Narrated by Ali (RA). Al-Bukhari and Muslim.",
+    "count": 1,
+    "fadl": "Dua when entering the place of relieving oneself.",
+    "type": 0
+  },
+  {
+    "order": 3,
+    "content": "غُفْرَانَكَ",
+    "translation": "I seek Your forgiveness.",
+    "transliteration": "Ghufranak.",
+    "source": "Narrated by Aishah (RA). Abu Dawud, Ibn Majah.",
+    "count": 1,
+    "fadl": "Say when exiting the restroom.",
+    "type": 0
+  },
+  {
+    "order": 4,
+    "content": "الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنِّي الأَذَى وَعَافَانِي",
+    "translation": "All praise is due to Allah who has removed from me the harm and granted me health.",
+    "transliteration": "Alhamdu lillahil-ladhi adhhaba 'anni al-adha wa 'afani.",
+    "source": "Narrated by Anas (RA). Ibn Majah.",
+    "count": 1,
+    "fadl": "Dua when exiting the restroom.",
+    "type": 0
+  }
+]

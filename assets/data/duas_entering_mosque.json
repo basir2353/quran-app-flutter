@@ -1,0 +1,32 @@
+[
+  {
+    "order": 1,
+    "content": "أَعُوذُ بِاللَّهِ الْعَظِيمِ وَبِوَجْهِهِ الْكَرِيمِ وَسُلْطَانِهِ الْقَدِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "translation": "I seek refuge in Allah the Almighty, in His noble Countenance and in His eternal authority from the accursed devil.",
+    "transliteration": "A'udhu billahil-'Azim wa biWajhihil-Karim wa Sultanihil-Qadim minash-shaytanir-rajim.",
+    "source": "Narrated by the practice of the Prophet (peace be upon him). Abu Dawud.",
+    "count": 1,
+    "fadl": "Say when entering the mosque.",
+    "type": 0
+  },
+  {
+    "order": 2,
+    "content": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "translation": "O Allah, open for me the gates of Your mercy.",
+    "transliteration": "Allahummaftah li abwaba rahmatik.",
+    "source": "Narrated by Abu Hurayrah (RA). Muslim.",
+    "count": 1,
+    "fadl": "When one enters the mosque and says this, Allah opens for him the gates of mercy.",
+    "type": 0
+  },
+  {
+    "order": 3,
+    "content": "بِسْمِ اللَّهِ وَالصَّلاَةُ وَالسَّلاَمُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+    "translation": "In the name of Allah, and peace and blessings be upon the Messenger of Allah. O Allah, open for me the gates of Your mercy.",
+    "transliteration": "Bismillahi was-salatu was-salamu 'ala Rasulillah. Allahummaftah li abwaba rahmatik.",
+    "source": "Narrated by Abu Hurayrah (RA). Ibn Majah.",
+    "count": 1,
+    "fadl": "Dua when entering the mosque.",
+    "type": 0
+  }
+]

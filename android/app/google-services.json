@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "245347516062",
+    "project_id": "super-app-71711",
+    "storage_bucket": "super-app-71711.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245347516062:android:2447133447857e2602458f",
+        "android_client_info": {
+          "package_name": "com.quranapp.quran_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkHcJ12cZyjrng9dqidSmmgJut1CLCvxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245347516062:android:42ef75de672effde02458f",
+        "android_client_info": {
+          "package_name": "com.rajaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkHcJ12cZyjrng9dqidSmmgJut1CLCvxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245347516062:android:9875728db3aa2e5202458f",
+        "android_client_info": {
+          "package_name": "com.remitance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkHcJ12cZyjrng9dqidSmmgJut1CLCvxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

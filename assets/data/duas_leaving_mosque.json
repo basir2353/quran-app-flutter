@@ -1,0 +1,22 @@
+[
+  {
+    "order": 1,
+    "content": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+    "translation": "O Allah, I ask You from Your bounty.",
+    "transliteration": "Allahumma inni as'aluka min fadlik.",
+    "source": "Narrated by Abu Hurayrah (RA). Muslim.",
+    "count": 1,
+    "fadl": "When one leaves the mosque and says this, Allah responds to him from His bounty.",
+    "type": 0
+  },
+  {
+    "order": 2,
+    "content": "بِسْمِ اللَّهِ وَالصَّلاَةُ وَالسَّلاَمُ عَلَى رَسُولِ اللَّهِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ، اللَّهُمَّ اعْصِمْنِي مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "translation": "In the name of Allah, and peace and blessings be upon the Messenger of Allah. O Allah, I ask You from Your bounty. O Allah, protect me from the accursed devil.",
+    "transliteration": "Bismillahi was-salatu was-salamu 'ala Rasulillah. Allahumma inni as'aluka min fadlik. Allahumma'simni minash-shaytanir-rajim.",
+    "source": "Narrated by Ibn 'Abbas (RA). Abu Dawud, Ibn Majah.",
+    "count": 1,
+    "fadl": "Dua when leaving the mosque.",
+    "type": 0
+  }
+]

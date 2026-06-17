@@ -1,0 +1,32 @@
+[
+  {
+    "order": 1,
+    "content": "بِسْمِ اللَّهِ",
+    "translation": "In the name of Allah.",
+    "transliteration": "Bismillah.",
+    "source": "Narrated by Abu Hurayrah (RA). Ibn Majah. The Prophet (peace be upon him) said: There is no wudu for one who does not mention the name of Allah upon it.",
+    "count": 1,
+    "fadl": "Say at the beginning of wudu.",
+    "type": 0
+  },
+  {
+    "order": 2,
+    "content": "أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ، اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+    "translation": "I bear witness that there is none worthy of worship but Allah alone, with no partner, and I bear witness that Muhammad is His servant and Messenger. O Allah, make me among those who repent and make me among those who purify themselves.",
+    "transliteration": "Ashhadu an la ilaha illallah wahdahu la sharika lah, wa ashhadu anna Muhammadan 'abduhu wa Rasuluh. Allahummaj'alni minat-tawwabina waj'alni minal-mutatahhirin.",
+    "source": "Narrated by 'Umar (RA). At-Tirmidhi, An-Nasa'i.",
+    "count": 1,
+    "fadl": "Whoever says this after completing wudu, the eight gates of Paradise are opened for him to enter through whichever he wishes.",
+    "type": 0
+  },
+  {
+    "order": 3,
+    "content": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+    "translation": "Glory and praise be to You, O Allah. I bear witness that there is none worthy of worship but You. I seek Your forgiveness and repent to You.",
+    "transliteration": "Subhanaka Allahumma wa bihamdik, ashhadu an la ilaha illa Anta, astaghfiruka wa atubu ilayk.",
+    "source": "Narrated from the practice of the Prophet (peace be upon him). An-Nasa'i.",
+    "count": 1,
+    "fadl": "Dua after completing wudu.",
+    "type": 0
+  }
+]

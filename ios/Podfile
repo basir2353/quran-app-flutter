@@ -1,0 +1,120 @@
+# Keep an explicit iOS platform so CocoaPods/Xcode don't guess (and to silence warnings).
+platform :ios, '13.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+# BoringSSL-GRPC clones google/boringssl over HTTPS. Flaky networks often fail with:
+# curl 56 (timeout), curl 18 (server closed early), early EOF / invalid index-pack.
+# Tune Git's HTTP stack for this process without editing ~/.gitconfig.
+ENV['GIT_HTTP_VERSION'] = 'HTTP/1.1'
+ENV['GIT_CONFIG_COUNT'] = '5'
+ENV['GIT_CONFIG_KEY_0'] = 'http.version'
+ENV['GIT_CONFIG_VALUE_0'] = 'HTTP/1.1'
+ENV['GIT_CONFIG_KEY_1'] = 'http.postBuffer'
+ENV['GIT_CONFIG_VALUE_1'] = '524288000'
+ENV['GIT_CONFIG_KEY_2'] = 'http.lowSpeedLimit'
+ENV['GIT_CONFIG_VALUE_2'] = '0'
+ENV['GIT_CONFIG_KEY_3'] = 'http.lowSpeedTime'
+ENV['GIT_CONFIG_VALUE_3'] = '999999'
+ENV['GIT_CONFIG_KEY_4'] = 'core.compression'
+ENV['GIT_CONFIG_VALUE_4'] = '0'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure flutter pub get is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Generated.xcconfig, then run flutter pub get"
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_ios_podfile_setup
+
+target 'Runner' do
+  use_frameworks! :linkage => :static
+
+  flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  strip_sim_arm64_exclusion = lambda do |config|
+    excluded = config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]']
+    return if excluded.nil?
+
+    arches = excluded.split(' ').map(&:strip).reject(&:empty?)
+    arches.delete('arm64')
+    if arches.empty?
+      config.build_settings.delete('EXCLUDED_ARCHS[sdk=iphonesimulator*]')
+    else
+      config.build_settings['EXCLUDED_ARCHS[sdk=iphonesimulator*]'] = arches.join(' ')
+    end
+  end
+
+  installer.pods_project.targets.each do |target|
+    flutter_additional_ios_build_settings(target)
+
+    target.build_configurations.each do |config|
+      strip_sim_arm64_exclusion.call(config)
+
+      if config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 13.0
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'
+      end
+    end
+
+    if target.name == 'BoringSSL-GRPC'
+      target.source_build_phase.files.each do |file|
+        if file.settings && file.settings['COMPILER_FLAGS']
+          flags = file.settings['COMPILER_FLAGS'].split
+          flags.reject! { |flag| flag == '-GCC_WARN_INHIBIT_ALL_WARNINGS' }
+          file.settings['COMPILER_FLAGS'] = flags.join(' ')
+        end
+      end
+    end
+  end
+
+  installer.pods_project.build_configurations.each do |config|
+    strip_sim_arm64_exclusion.call(config)
+  end
+
+  # Aggregate targets generate `Pods-Runner.*.xcconfig`, which is what the app actually includes.
+  support_root = File.join(__dir__, 'Pods', 'Target Support Files', 'Pods-Runner')
+  Dir.glob(File.join(support_root, 'Pods-Runner.*.xcconfig')).each do |xcconfig_path|
+    contents = File.read(xcconfig_path)
+    next unless contents.include?('EXCLUDED_ARCHS[sdk=iphonesimulator*]')
+
+    new_contents = contents.gsub(/^EXCLUDED_ARCHS\[sdk=iphonesimulator\*\]\s*=\s*.*\n/, '')
+    File.write(xcconfig_path, new_contents) if new_contents != contents
+  end
+
+  # Xcode 16.3+ Clang is stricter about dependent template names; gRPC 1.62
+  # (from Firebase 10.x Firestore) needs an explicit empty arg list. See
+  # https://github.com/grpc/grpc/issues/39458
+  ['gRPC-Core', 'gRPC-C++'].each do |grpc_pod|
+    basic_seq = File.join(__dir__, 'Pods', grpc_pod, 'src', 'core', 'lib', 'promise', 'detail', 'basic_seq.h')
+    next unless File.exist?(basic_seq)
+
+    File.chmod(0o644, basic_seq) if File.readable?(basic_seq)
+    contents = File.read(basic_seq)
+    old_line = 'Traits::template CallSeqFactory(f_, *cur_, std::move(arg))'
+    new_line = 'Traits::template CallSeqFactory<>(f_, *cur_, std::move(arg))'
+    if contents.include?(old_line) && !contents.include?(new_line)
+      File.write(basic_seq, contents.gsub(old_line, new_line))
+    end
+  end
+end

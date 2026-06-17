@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#8B7355" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Hands in prayer position (dua) -->
+  <path d="M7 20l-3-3v-6a2 2 0 0 1 2-2h2l2-3h4l2 3h2a2 2 0 0 1 2 2v6l-3 3"/>
+  <path d="M12 6V3"/>
+  <!-- Heart symbol representing supplication -->
+  <path d="M12 13c-1.5-1.5-3-1.5-3 0s1.5 3 3 4.5c1.5-1.5 3-3 3-4.5s-1.5-1.5-3 0"/>
+</svg>
